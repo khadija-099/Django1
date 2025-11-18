@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <ul>
+        <!-- <li>item one</li>
+        <li>item two</li>
+        <li>item three</li> --> rather than hard coding we will loop through the tasks list in tasks/views.py
+        
+        {% for task in tasks %}
+            <li>{{ task }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
